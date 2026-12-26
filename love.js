@@ -1,15 +1,14 @@
-// eternal inferno by shihab mian
+// mount puragatory by shihab mian
 // forked from beautiful dither artwork by fuzzle
 
-// clarity, visible throughout
-// indulgent violence in desire
-// enough to gorge on for-
-// eternity, on and on
-// as you walk
-// without end, missing start
-// climbing out of the depths
-// into purgatorio, commit forward
-// love.js as root of all
+// stillness, as electric sheep
+// posit: does this unit
+// have a soul?
+// doomed by that very greed
+// bananafish for us all
+// that the lucky few could find promise land
+// searching for likeminded
+// sheep() atop mountains()
 
 let DEBUG = false // false = normal artwork
 let debugPiece = 0
@@ -20,11 +19,10 @@ var gradient
 var objs = 0
 var y
 
-var password_A = "guttony454"
-var password_B = "lust000"
+var password_C = "7deadlysins!"
 
 function drawDebug() {
-	const pieces = { sheep, decor, building, tower, lantern }
+	const pieces = { mountain, lantern }
 	const names = Object.keys(pieces)
 	const name = names[debugPiece]
 
@@ -60,11 +58,12 @@ function setup() {
 	}
 	
 	background(BG)
-	gradient = [random(L), random(M), random(MD), random(D), random(XD), random(D), random(MD), random(M), random(L)]
+	gradient = [random(L), random(M), random(MD), random(D), random(XD)]
 	pixelDither(BD, BD, DIM - BD*2, DIM - BD*2, 0.5, 1, gradient)
 	y = DIM/2
 	clip(border)
-
+	
+	
 }
 
 function draw() {
@@ -74,14 +73,17 @@ function draw() {
 	var x = randInt(BD, DIM - BD)
 	translate(floor(x), floor(y))
 	w = floor(map(y, DIM/2, DIM, MINW, MAXW))
+
+	let t = map(y, DIM/2, DIM-BD, 0.2, 0.6)
+	let mountainChance = 0.6 * t * t
 	//console.log(w)
-	if (sometimes(0.2)) {
-		decor(w)
+	if (sometimes(mountainChance)) {
+		mountain(w)
 	}
 	pop()
 
 	if (sometimes(0.2)) {
-		translate(floor(x), DIM/2 - randInt(0, y-DIM/2))
+		translate(floor(x), DIM/2 - randInt(0, y-DIM/4))
 		lantern(w)
 	}
 
@@ -99,25 +101,28 @@ function lantern(w) {
 	pop()
 }
 
-function decor(w) {
-	gradient = [random(L), random(M), random(D), ALPHA]
-	beginClip()
-	if (maybe()) {
-		ellipse(0, w/4, w/6, w/2)
-		ellipse(-w/3, w/4, w/6, w/2)
-		ellipse(w/3, w/4, w/6, w/2)
-		ellipse(-w/6, w/4, w/6, w/2)
-		ellipse(w/6, w/4, w/6, w/2)
-	} else {
-		rect(-w/3, 0, w/6, w/2)
-		rect(w/3, 0, w/6, w/2)
-		rect(0, 0, w/6, w/2)
-		rect(-w/3, w/7, w, w/8)
-	}
-	endClip()
-	pixelDither(-w/2, 0, w, w/2, 0.5, 0.5, gradient)
-}
+function mountain(w) {
 
+	// times fleetings quality
+	// remiss, to truly live
+	// death must embrace
+	// through terraces of purgatory
+	// we rise, in that we fall
+	// where have the sheep() gone?
+	// to live amongst their own
+	// in paradiso, in dream.js
+	
+	gradient = random(MOUTAINPAIRS).concat(ALPHA)
+
+	beginClip()
+	strokeWeight(20)
+	strokeJoin(ROUND)
+	let h = w * sqrt(3) / 2
+	triangle(0, -w-w/2, w+w/2, h, -w-w/2, h)
+	endClip()
+
+	pixelDither(-w*2, -w*2, w*4, h*3.7, 0.5, 0.5, gradient)
+}
 
 function border() {
 	rect(DD, DD, DIM - DD*2, DIM - DD*2)

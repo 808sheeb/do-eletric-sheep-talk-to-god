@@ -17,18 +17,21 @@ const PAL = ["#FB2300", "#FF781E", "#E4EF00", "#80C372",
 		     "#2600FF", "#261B63", "#551976", "#FF6AFA", 
 		     "#6D5604", "#00A48B", "#2A2526"]
 
-const L  = ["#111"]  
-const M  = ["#FB2300"]  
-const MD = ["#aaa"]  
-const D  = ["#333"]  
-const XD = ["#000"]  
+const L  = ["#023569"]  
+const M  = ["#0064FF"]  
+const MD = ["#ffcdbf"]  
+const XD  = ["#cfa1c3"]  
+const D = ["#ffbff9"]  
 
 const LANTERNPAIRS = [
-	["#FB2300", "#333333"],
-	["#333333", "#FB2300"],
-	["#FB2300", "#F9F5E0"],
-	["#F9F5E0", "#333333"],
-	["#F9F5E0", "#FB2300"]
+	["#FFF", "#a3d1ff"]
+	
+]
+
+const MOUTAINPAIRS = [
+	["#FFF", "#b0e7ff"],
+	["#FFF", "#ba8fff"] ,
+	["#FFF", "#ffd6f3"]
 	
 ]
 
