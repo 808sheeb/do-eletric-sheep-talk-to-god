@@ -1,0 +1,19 @@
+html,
+body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+
+body {
+	display: flex;
+	 justify-content: center;
+	align-items: center;
+	background: #F9F5E0;
+}
+
+canvas {
+	display: block;
+	width: min(800px, 100vw, 100vh) !important;
+	height: min(800px, 100vw, 100vh) !important;
+}
