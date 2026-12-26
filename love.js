@@ -19,8 +19,6 @@ var gradient
 var objs = 0
 var y
 
-var password_C = "7deadlysins!"
-
 function drawDebug() {
 	const pieces = { mountain, lantern }
 	const names = Object.keys(pieces)
