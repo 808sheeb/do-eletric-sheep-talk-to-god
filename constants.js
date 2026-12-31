@@ -12,27 +12,74 @@ const BG = "#E8E0E0"
 const BG2 = "#F9F5E0"
 const ALPHA = "#FFF0"
 
+const SUNC = [ "#ffbd96", "#feffb3", "#FFF0", "#FFF0"]
+
 const PAL = ["#FB2300", "#FF781E", "#E4EF00", "#80C372",
 		     "#1A9D00", "#004930", "#6AB4E1", "#0064FF",
 		     "#2600FF", "#261B63", "#551976", "#FF6AFA", 
 		     "#6D5604", "#00A48B", "#2A2526"]
 
-const L  = ["#023569"]  
-const M  = ["#0064FF"]  
-const MD = ["#ffcdbf"]  
-const XD  = ["#cfa1c3"]  
-const D = ["#ffbff9"]  
+const L  = ["#0B2A6F", "#1B2F85", "#04466E"]   // deep navy (top)
+const M  = ["#0A78E8", "#2F6FF0", "#0C92E0"]   // bright blue
+const MD = ["#8C9CFA", "#B28EF2", "#8FAAF5"]   // periwinkle / lavender
+const D  = ["#E688BE", "#C993DE", "#F28AA8"]   // orchid / pink
+const XD = ["#FB6A4A", "#FF8C42", "#FA7A66"]   // coral / orange (horizon)
 
 const LANTERNPAIRS = [
-	["#FFF", "#a3d1ff"]
+	["#F9F5E0", "#E4EF00"],
+	["#F9F5E0", "#6AB4E1"],
+	["#F9F5E0", "#80C372"],
+	["#F9F5E0", "#FF6AFA"],
+	["#FF781E", "#FB2300"],
+	["#E4EF00", "#FF781E"],
+	["#FF6AFA", "#00A48B"],
+	["#6AB4E1", "#00A48B"],
+	["#6AB4E1", "#FF6AFA"],
+	["#FF6AFA", "#FB2300"],
+	["#E4EF00", "#FF6AFA"],
+	["#E4EF00", "#FF781E"],
+	["#80C372", "#00A48B"],
+	["#00A48B", "#1A9D00"],
+	["#80C372", "#1A9D00"],
 	
 ]
 
-const MOUTAINPAIRS = [
-	["#FFF", "#b0e7ff"],
-	["#FFF", "#ba8fff"] ,
-	["#FFF", "#ffd6f3"]
-	
+const ISLANDPAIRS = [
+	["#00A48B", "#1A9D00"],
+	["#80C372", "#1A9D00"],
+]
+
+const ALLPAIRS = [
+	["#FB2300", "#551976"],
+	["#FF6AFA", "#FB2300"],
+	["#FF781E", "#FB2300"],
+	["#1A9D00", "#2600FF"],
+	["#2600FF", "#551976"],
+	["#FF6AFA", "#0064FF"],
+	["#E4EF00", "#FF6AFA"],
+	["#E4EF00", "#FF781E"],
+	["#FF781E", "#6D5604"],
+	["#80C372", "#551976"],
+	["#80C372", "#00A48B"],
+	["#00A48B", "#1A9D00"],
+	["#80C372", "#1A9D00"],
+	["#1A9D00", "#004930"],
+	["#FB2300", "#6D5604"],
+	["#6D5604", "#2A2526"],
+	["#551976", "#2A2526"],
+	["#2600FF", "#004930"],
+	["#1A9D00", "#6D5604"],
+	["#00A48B", "#004930"],
+	["#FF6AFA", "#00A48B"],
+	["#6AB4E1", "#00A48B"],
+	["#6AB4E1", "#FF6AFA"],
+	["#6AB4E1", "#0064FF"],
+	["#F9F5E0", "#E4EF00"],
+	["#F9F5E0", "#6AB4E1"],
+	["#F9F5E0", "#80C372"],
+	["#F9F5E0", "#FF6AFA"],
+	["#004930", "#2A2526"],
+	["#551976", "#2A2526"],
 ]
 
 // My custom noise gradient. Its not very efficient and a WIP
